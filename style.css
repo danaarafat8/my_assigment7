@@ -1,0 +1,117 @@
+/* إعدادات الصفحة */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding-top: 56px;
+    background-color: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    min-height: 56px;
+}
+
+.navbar-brand {
+    font-size: 20px;
+}
+
+/* Carousel */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* قائمة الطعام */
+.card {
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.card-text {
+    color: #777;
+    line-height: 1.8;
+}
+
+.price {
+    color: #198754;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* من نحن */
+.about-section {
+    background-color: #f8f9fa;
+}
+
+.about-section p {
+    color: #666;
+    line-height: 1.9;
+}
+
+.about-section ul {
+    line-height: 2;
+}
+
+/* الحجز */
+.booking-section {
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #212529 !important;
+}
+
+footer h4 {
+    font-size: 20px;
+}
+
+footer p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+footer a {
+    margin-left: 5px;
+}
+
+/* الشاشات الصغيرة */
+@media (max-width: 768px) {
+
+    .carousel-item img {
+        height: 300px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 13px;
+    }
+
+}
